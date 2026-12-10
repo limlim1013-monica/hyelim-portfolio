@@ -192,6 +192,11 @@
   #summary .tbl { border-top: 0; gap: 12px; }
   #summary .tbl div { background: #fff; border: 0; border-radius: 10px; padding: 18px 20px; }
   .fit h3::before { background: #0000ED; }
+  /* 헤더: 히어로 아래 선·제목과 같은 진회색 (파랑·연보라는 비교 후 제외) */
+  header.nav { background: #1F1F1F; border-bottom: 0; backdrop-filter: none; }
+  header.nav .brand { color: #fff; }
+  nav ul { color: rgba(255,255,255,.75); }
+  nav a:hover { color: #fff; background: rgba(255,255,255,.12); }
   @media (max-width: 860px) { #fit .sec-title::before, #summary .sec-title::before, #projects .sec-title::before, #career .sec-title::before, #slides .sec-title::before { font-size: 34px; } #summary, #career { margin-top: 64px; padding-bottom: 56px; } }
 </style>
 </head>
