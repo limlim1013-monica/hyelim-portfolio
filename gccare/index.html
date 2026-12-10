@@ -181,6 +181,18 @@
   .gallery button, .thumb { transition: border-color .15s, box-shadow .15s, transform .15s; }
   .gallery button:hover, .thumb:hover { box-shadow: 0 8px 20px rgba(20,24,60,.10); transform: translateY(-2px); }
   @media (max-width: 860px) { .sec-title { font-size: 22px; } summary { grid-template-columns: 1fr 34px; } }
+  /* A안(장표형, 사용자 선택 12/10): 영문 대제목 + 작은 한글 제목 한 줄, 회색 패널 구간, 파란 직무 라벨 */
+  .sec-title { display: flex; align-items: baseline; flex-wrap: wrap; gap: 4px 14px; padding: 0; font-size: 16px; font-weight: 700; color: #6B6B6B; margin-bottom: 22px; }
+  .sec-title::after { display: none; }
+  #fit .sec-title::before, #summary .sec-title::before, #projects .sec-title::before, #career .sec-title::before, #slides .sec-title::before { display: inline; font-size: 44px; font-weight: 900; letter-spacing: -.01em; line-height: 1.1; color: #5B5B5B; }
+  #fit .sec-title::before { content: 'FIT'; } #summary .sec-title::before { content: 'SUMMARY'; } #projects .sec-title::before { content: 'PROJECT'; } #career .sec-title::before { content: 'CAREER'; } #slides .sec-title::before { content: 'PORTFOLIO'; }
+  .hero h1::before { content: '헬스케어 서비스 기획 · 서비스기획 PM'; display: block; font-size: 16px; font-weight: 700; color: #0000ED; letter-spacing: 0; margin-bottom: 14px; }
+  #summary, #career { background: #F4F6FB; padding-bottom: 72px; margin-top: 80px; }
+  #summary + section, #career + section { padding-top: 80px; }
+  #summary .tbl { border-top: 0; gap: 12px; }
+  #summary .tbl div { background: #fff; border: 0; border-radius: 10px; padding: 18px 20px; }
+  .fit h3::before { background: #0000ED; }
+  @media (max-width: 860px) { #fit .sec-title::before, #summary .sec-title::before, #projects .sec-title::before, #career .sec-title::before, #slides .sec-title::before { font-size: 34px; } #summary, #career { margin-top: 64px; padding-bottom: 56px; } }
 </style>
 </head>
 <body>
